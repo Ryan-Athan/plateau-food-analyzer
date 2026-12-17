@@ -1,0 +1,29 @@
+# Secrets
+.streamlit/secrets.toml
+.env
+.env.*
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Dataset and archives
+subset_15_foods/
+*.zip
+
+# Model artifacts
+*.pth
+*.joblib
+
+# Required application checkpoint
+!models/resnet50_15foods_best.pth
+
+# Duplicate folders
+reports/comparison/comparison/
+
+# Local system files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,37 @@
+{
+  "architecture": "resnet50",
+  "checkpoint": "resnet50_15foods_best.pth",
+  "classes": [
+    "apple_pie",
+    "baklava",
+    "beignets",
+    "cannoli",
+    "carrot_cake",
+    "cheesecake",
+    "chocolate_cake",
+    "churros",
+    "creme_brulee",
+    "cup_cakes",
+    "donuts",
+    "french_toast",
+    "macarons",
+    "pancakes",
+    "waffles"
+  ],
+  "input_size": [
+    224,
+    224
+  ],
+  "color": "RGB",
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "source": "supplied handoff and training notebook"
+}

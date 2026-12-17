@@ -1,0 +1,16 @@
+image_count,class_name,display_name,serving_size,calories,fat_g,carbs_g,protein_g
+1000,apple_pie,Apple Pie,1 slice (~125g),296,13.7,42.6,2.4
+1000,baklava,Baklava,1 piece (~50g),234,14.5,24.5,3.4
+1000,beignets,Beignets,2 pieces (~60g),210,11.0,25.0,3.5
+1000,cannoli,Cannoli,1 piece (~85g),245,12.8,24.0,6.2
+1000,carrot_cake,Carrot Cake,1 slice (~100g),360,19.0,44.0,4.2
+1000,cheesecake,Cheesecake,1 slice (~115g),370,25.5,29.0,6.4
+1000,chocolate_cake,Chocolate Cake,1 slice (~100g),371,17.5,50.6,4.9
+1000,churros,Churros,2 pieces (~70g),250,14.0,28.0,3.0
+1000,creme_brulee,Creme Brulee,1 serving (~120g),340,24.0,25.0,5.5
+1000,cup_cakes,Cupcakes,1 cupcake (~65g),265,11.5,38.0,2.8
+1000,donuts,Donuts,1 donut (~65g),270,14.5,32.0,3.5
+1000,french_toast,French Toast,2 slices (~130g),310,13.0,36.0,11.0
+1000,macarons,Macarons,3 pieces (~45g),210,9.5,28.5,3.0
+1000,pancakes,Pancakes,2 medium (~110g),260,7.5,39.0,7.0
+1000,waffles,Waffles,1 Belgian (~120g),310,14.0,38.0,7.5

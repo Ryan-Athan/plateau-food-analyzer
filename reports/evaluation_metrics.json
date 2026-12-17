@@ -1,0 +1,33 @@
+{
+  "source": "Saved output of supplied 02_model_training_eval_v2 notebook; historical custom split; not independently rerun",
+  "accuracy": 0.8738,
+  "macro_precision": 0.8763,
+  "macro_recall": 0.8738,
+  "macro_f1": 0.8742,
+  "val_accuracy": 0.8724,
+  "train_images": 10500,
+  "val_images": 2250,
+  "test_images": 2250,
+  "history": {
+    "train_acc": [
+      0.6828,
+      0.8617,
+      0.9091
+    ],
+    "val_acc": [
+      0.8427,
+      0.8489,
+      0.8724
+    ],
+    "train_loss": [
+      1.1218,
+      0.462,
+      0.2969
+    ],
+    "val_loss": [
+      0.5351,
+      0.492,
+      0.4417
+    ]
+  }
+}
